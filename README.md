@@ -55,21 +55,6 @@ Camera–LiDAR Sensor Fusion · Point Cloud Upsampling · Depth Estimation & 3D 
 
 ---
 
-## Personal Projects
-
-### [Parking Lot Monitor — Camera + LiDAR](https://github.com/joesiheon496/parking-lot-monitor)
-
-카메라 1대와 LiDAR 1대로 야외 주차장의 주차칸마다 **빈칸 / 찬칸**을 실시간 판정하는 관제 시스템.
-
-<a href="https://github.com/joesiheon496/parking-lot-monitor"><img src="https://raw.githubusercontent.com/joesiheon496/parking-lot-monitor/main/assets/preview_day.jpg" alt="Parking Lot Monitor — camera / LiDAR / fused view" width="100%"></a>
-
-<sub>왼쪽부터 카메라 + 판정 · LiDAR 단독 · LiDAR + 카메라 색 (초록 = 빈칸, 빨강 = 주차, 흰 점 = LiDAR 높이로 판정한 칸)</sub>
-
-- **Camera–LiDAR 캘리브레이션** — LiDAR 점을 영상 픽셀에 정확히 투영해 점마다 카메라 색을 입힘
-- **주차칸 자동 생성** — LiDAR 바닥면 추정 → 탑뷰 변환 → 흰 주차선 검출로 칸 폴리곤 생성 (수작업 없음)
-- **점유 판정** — YOLO 차량 세그멘테이션 + 칸 바닥 위로 솟은 LiDAR 점 융합, 가려진 칸과 야간의 어두운 차까지 판정
-- **사람 검출 · 웹 실시간 뷰** — 카메라, 3D 점군, 주차칸 맵을 브라우저에서 몇 초마다 갱신
-
 ## Projects
 
 ### SensorFusion
@@ -103,3 +88,20 @@ Ouster OS1 LiDAR와 카메라 데이터를 융합하는 5단계 파이프라인 
 
 - **Email**: [josehan1234@gmail.com](mailto:josehan1234@gmail.com)
 - **Blog**: [joesiheon496.github.io](https://joesiheon496.github.io/)
+
+---
+
+## Personal Projects
+
+### [Parking Lot Monitor — Camera + LiDAR](https://github.com/joesiheon496/parking-lot-monitor)
+
+카메라 1대와 LiDAR 1대로 야외 주차장의 주차칸마다 **빈칸 / 찬칸**을 실시간 판정하는 관제 시스템.
+
+<a href="https://github.com/joesiheon496/parking-lot-monitor"><img src="https://raw.githubusercontent.com/joesiheon496/parking-lot-monitor/main/assets/preview_day.jpg" alt="Parking Lot Monitor — camera / LiDAR / fused view" width="100%"></a>
+
+<sub>왼쪽부터 카메라 + 판정 · LiDAR 단독 · LiDAR + 카메라 색 (초록 = 빈칸, 빨강 = 주차, 흰 점 = LiDAR 높이로 판정한 칸)</sub>
+
+- **Camera–LiDAR 캘리브레이션** — LiDAR 점을 영상 픽셀에 정확히 투영해 점마다 카메라 색을 입힘
+- **주차칸 자동 생성** — LiDAR 바닥면 추정 → 탑뷰 변환 → 흰 주차선 검출로 칸 폴리곤 생성 (수작업 없음)
+- **점유 판정** — YOLO 차량 세그멘테이션 + 칸 바닥 위로 솟은 LiDAR 점 융합, 가려진 칸과 야간의 어두운 차까지 판정
+- **사람 검출 · 웹 실시간 뷰** — 카메라, 3D 점군, 주차칸 맵을 브라우저에서 몇 초마다 갱신
